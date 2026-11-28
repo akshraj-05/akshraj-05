@@ -62,9 +62,9 @@ Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** int
 
 | Project | What it does |
 |---|---|
-| 🧭 [**ToolSpotter**](https://github.com/akshraj-05/toolspotter) | Picks the right tools for AI agents from large catalogs |
-| 🤝 [**HirePilot AI**](https://github.com/akshraj-05/hirepilot-ai) | AI-assisted resume screening and candidate review |
-| ⚡ [**Go + Kafka Pipeline**](https://github.com/akshraj-05/GoLang-Kafka-Streamline-Concurrency-in-Action) | Concurrent event validation and storage |
+|[**ToolSpotter**](https://github.com/akshraj-05/toolspotter) | Picks the right tools for AI agents from large catalogs |
+|[**HirePilot AI**](https://github.com/akshraj-05/hirepilot-ai) | AI-assisted resume screening and candidate review |
+|[**Go + Kafka Pipeline**](https://github.com/akshraj-05/GoLang-Kafka-Streamline-Concurrency-in-Action) | Concurrent event validation and storage |
 
 ## 💻 Tech Stack
 
