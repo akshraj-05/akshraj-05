@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Akshraj Chavda</h1>
 <h3 align="center">Backend & AI Engineer · Production multi-agent AI systems · 18 Merged Elastic PRs</h3>
-<p align="center"><a href="https://akshraj-chavda.vercel.app"><strong>Portfolio: akshraj-chavda.vercel.app</strong></a></p>
+<p align="center"><a href="https://akshraj-chavda.vercel.app"><strong>Portfolio</strong></a></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=2F81F7&center=true&vCenter=true&width=650&lines=Building+AI+Agents+and+Backend+Systems;18+Merged+Elastic+PRs;1%2C000%2B+LeetCode+Problems+Solved" alt="Animated summary: AI agents and backend systems, 18 merged Elastic PRs, 1,000+ LeetCode problems" />
