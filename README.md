@@ -1,17 +1,19 @@
-<h1 align="center">Hi 👋, I'm Akshraj Chavda</h1>
-<h3 align="center">Software Engineer · AI Agents & Backend Systems · 18 Merged Elastic PRs</h3>
+<h1 align="center">Hi, I'm Akshraj Chavda</h1>
+<h3 align="center">Backend & AI Engineer · Production multi-agent AI systems · 18 Merged Elastic PRs</h3>
+<p align="center"><a href="https://akshraj-chavda.vercel.app"><strong>Portfolio: akshraj-chavda.vercel.app</strong></a></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=2F81F7&center=true&vCenter=true&width=650&lines=Building+AI+Agents+and+Backend+Systems;18+Merged+Elastic+PRs;1%2C000%2B+LeetCode+Problems+Solved" alt="Animated summary: AI agents and backend systems, 18 merged Elastic PRs, 1,000+ LeetCode problems" />
 </p>
 
 <p align="center">
+  <a href="https://akshraj-chavda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17171C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/akshraj-chavda"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:akshrajchavda1520@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/akshraj_05/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
-## 🚀 Open Source
+## Open Source
 
 **18 merged PRs across 4 Elastic repositories** (including 3 backports), authored from my [work account](https://github.com/search?q=org%3Aelastic+author%3Aakshraj-crest+is%3Apr+is%3Amerged&type=pullrequests).
 Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** integrations.
@@ -58,15 +60,15 @@ Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** int
 
 </details>
 
-## 🛠️ Projects
+## Projects
 
 | Project | What it does |
 |---|---|
 |[**ToolSpotter**](https://github.com/akshraj-05/toolspotter) | Picks the right tools for AI agents from large catalogs |
-|[**HirePilot AI**](https://github.com/akshraj-05/hirepilot-ai) | AI-assisted resume screening and candidate review |
+|[**HirePilot AI**](https://github.com/akshraj-05/hirepilot-ai) | Multi-agent hiring platform: scores resumes, recruiters override decisions and schedule interviews |
 |[**Go + Kafka Pipeline**](https://github.com/akshraj-05/GoLang-Kafka-Streamline-Concurrency-in-Action) | Concurrent event validation and storage |
 
-## 💻 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -81,7 +83,7 @@ Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** int
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS" />
 </p>
 
-## 🧠 Problem Solving
+## Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/u/akshraj_05/">
@@ -100,9 +102,10 @@ Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** int
   </a>
 </p>
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
+  <a href="https://akshraj-chavda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17171C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/akshraj-chavda"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/akshraj_05/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="mailto:akshrajchavda1520@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
