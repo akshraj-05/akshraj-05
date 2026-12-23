@@ -13,7 +13,11 @@
   <a href="https://leetcode.com/u/akshraj_05/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
-## Open Source
+Software engineer at Crest Data (2.5+ years). I build multi-agent AI systems in production, with evals and tracing, and deliver client work for Elastic.
+
+## Elastic Contributions
+
+Client work at Crest Data, merged into Elastic's public repositories.
 
 **18 merged PRs across 4 Elastic repositories** (including 3 backports), authored from my [work account](https://github.com/search?q=org%3Aelastic+author%3Aakshraj-crest+is%3Apr+is%3Amerged&type=pullrequests).
 Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** integrations.
@@ -64,8 +68,8 @@ Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** int
 
 | Project | What it does |
 |---|---|
-|[**ToolSpotter**](https://github.com/akshraj-05/toolspotter) | Picks the right tools for AI agents from large catalogs |
-|[**HirePilot AI**](https://github.com/akshraj-05/hirepilot-ai) | Multi-agent hiring platform: scores resumes, recruiters override decisions and schedule interviews |
+|[**ToolSpotter**](https://github.com/akshraj-05/toolspotter) | Picks the right tools for AI agents from large catalogs · 95% on 110 held-out requests · on PyPI & Docker Hub |
+|[**HirePilot AI**](https://github.com/akshraj-05/hirepilot-ai) | Multi-agent hiring platform: scores resumes, recruiters override decisions and schedule interviews (AI Agent Olympics, Milan AI Week 2026) |
 |[**Go + Kafka Pipeline**](https://github.com/akshraj-05/GoLang-Kafka-Streamline-Concurrency-in-Action) | Concurrent event validation and storage |
 
 ## Tech Stack
@@ -79,6 +83,8 @@ Primary author of the **IBM QRadar**, **IRONSCALES** and **BeyondTrust EPM** int
   <img src="https://img.shields.io/badge/Temporal-000000?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal" />
   <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS" />
 </p>
